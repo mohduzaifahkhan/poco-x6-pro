@@ -6,8 +6,8 @@ import { cn } from '@/lib/utils';
 import Link from 'next/link';
 
 const navLinks = [
-    { name: 'Overview', href: '#overview' },
-    { name: 'Performance', href: '#performance' },
+    { name: 'Overview', href: '/overview' },
+    { name: 'Performance', href: '/performance' },
     { name: 'Camera', href: '#camera' },
     { name: 'Battery', href: '#battery' },
     { name: 'Specs', href: '#specs' },

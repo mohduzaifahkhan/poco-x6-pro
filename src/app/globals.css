@@ -1,5 +1,12 @@
 @import "tailwindcss";
 
+@font-face {
+  font-family: 'Houstender';
+  src: url('/fonts/HoustanderDemo.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
 @theme {
   --color-background: #050505;
   --color-foreground: #ffffff;
@@ -8,6 +15,9 @@
   --color-brand-charcoal-light: #0A0A0C;
   --color-brand-blue: #0050FF;
   --color-brand-cyan: #00D6FF;
+
+  --font-orbitron: var(--font-orbitron);
+  --font-houstender: 'Houstender', sans-serif;
 }
 
 body {
@@ -19,13 +29,16 @@ body {
 ::-webkit-scrollbar {
   width: 8px;
 }
+
 ::-webkit-scrollbar-track {
   background: var(--color-brand-charcoal);
 }
+
 ::-webkit-scrollbar-thumb {
   background: #333;
   border-radius: 4px;
 }
+
 ::-webkit-scrollbar-thumb:hover {
   background: #555;
 }
